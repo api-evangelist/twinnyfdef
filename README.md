@@ -1,4 +1,4 @@
-# Twinnyfdef
+# Twinny Inc.
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,19 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Twinnyfdef is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Twinny Inc. develops AI-driven autonomous driving technologies for logistics and factory automation, offering innovative solutions that transform material handling, order picking, and warehouse operations. Leveraging computer vision, robotics, and advanced navigation algorithms, Twinny aims to increase efficiency, safety, and scalability for modern supply chains.
 
 **Areas:** Company
 
-## Twinnyfdef on APIs.io
+## Twinny Inc. on APIs.io
 
-Everything profiled for Twinnyfdef is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/twinnyfdef/](https://apis.io/providers/twinnyfdef/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Twinny Inc. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/twinnyfdef/](https://apis.io/providers/twinnyfdef/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- Twinny API — API for Twinny services
+
+_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
 
 ## Where to find this API
 
@@ -86,7 +92,7 @@ Not yet rated. See [apis.io/providers/twinnyfdef/](https://apis.io/providers/twi
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Twinnyfdef: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Twinny Inc.: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
