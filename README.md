@@ -66,7 +66,7 @@
 
 Twinny Inc. develops AI-driven autonomous driving technologies for logistics and factory automation, offering innovative solutions that transform material handling, order picking, and warehouse operations. Leveraging computer vision, robotics, and advanced navigation algorithms, Twinny aims to increase efficiency, safety, and scalability for modern supply chains.
 
-**Areas:** Company
+**Areas:** Logistics · Robotics
 
 ## Twinny Inc. on APIs.io
 
@@ -74,19 +74,72 @@ Everything profiled for Twinny Inc. is published on APIs.io rather than in this 
 
 ### APIs (1)
 
-- Twinny API — API for Twinny services
+- [Twinny API](https://apis.io/apis/twinnyfdef/twinny-api/) — API for Twinny services
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Twinny Inc. Domain Security](https://apis.io/security/twinnyfdef/twinnyfdef-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://twinny.ai)
+- [Privacy policy](https://twinny.ai/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/twinnyfdef/](https://apis.io/providers/twinnyfdef/).
+**Kin Score 4.1** — minimal · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 41.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 8.5 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/twinnyfdef/](https://apis.io/providers/twinnyfdef/).
 
 ## How this profile is made
 
